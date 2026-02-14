@@ -1,0 +1,11 @@
+torch
+torchvision
+tensorflow
+transformers
+datasets
+evaluate
+mlflow
+scikit-learn
+numpy
+matplotlib
+pillow
